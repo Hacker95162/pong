@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "cQwyr2tOpNMhmAk/l8jo7yinJhBC6r3zlqLe89DoSyOa6cZwhA0k1/KI9d9WQ7+GkyPTY16sgeOUNfV/C6DuIQ==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Hacke\\main\\workspace\\Game_developer\\pong\\pong.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Hacke\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.2\\microsoft.net.illink.tasks.8.0.2.nupkg.sha512",
+    "C:\\Users\\Hacke\\.nuget\\packages\\raylib-cs\\7.0.1\\raylib-cs.7.0.1.nupkg.sha512",
+    "C:\\Users\\Hacke\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\8.0.2\\microsoft.netcore.app.runtime.win-x64.8.0.2.nupkg.sha512",
+    "C:\\Users\\Hacke\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\8.0.2\\microsoft.windowsdesktop.app.runtime.win-x64.8.0.2.nupkg.sha512",
+    "C:\\Users\\Hacke\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\8.0.2\\microsoft.aspnetcore.app.runtime.win-x64.8.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

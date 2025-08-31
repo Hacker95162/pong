@@ -1,0 +1,6 @@
+C:\Users\Hacke\main\workspace\Game_developer\pong\bin\Release\net8.0\win-x64\publish\pong.pdb
+C:\Users\Hacke\main\workspace\Game_developer\pong\bin\Release\net8.0\win-x64\publish\sound\hit.wav
+C:\Users\Hacke\main\workspace\Game_developer\pong\bin\Release\net8.0\win-x64\publish\sound\menu_select.wav
+C:\Users\Hacke\main\workspace\Game_developer\pong\bin\Release\net8.0\win-x64\publish\sound\Readme.txt
+C:\Users\Hacke\main\workspace\Game_developer\pong\bin\Release\net8.0\win-x64\publish\sound\score.wav
+C:\Users\Hacke\main\workspace\Game_developer\pong\bin\Release\net8.0\win-x64\publish\pong.exe

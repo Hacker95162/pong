@@ -1,0 +1,2 @@
+MusicVolume=0.8000001
+SoundVolume=0.7
