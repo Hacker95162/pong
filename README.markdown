@@ -51,7 +51,7 @@ A classic Pong game built with C# (.NET 8.0) and Raylib-cs 7.0.1. Features inclu
 
 ```
 pong/
-├── assets/                    # Audio files
+├── sound/                    # Audio files
 │   ├── background_music.mp3
 │   ├── paddle_hit.wav
 │   ├── score.wav
